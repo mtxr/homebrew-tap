@@ -1,28 +1,28 @@
 class Csw < Formula
   desc "Switch between Claude Code and Claude Desktop accounts"
   homepage "https://github.com/mtxr/claude-switch"
-  version "1.2.1"
+  version "1.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mtxr/claude-switch/releases/download/v1.2.1/csw-aarch64-apple-darwin"
-      sha256 "bf0d462aa7356ce689d162b039cd04a014102396c0ec418669c2b9ef7d96b643"
+      url "https://github.com/mtxr/claude-switch/releases/download/v1.3.1/csw-aarch64-apple-darwin"
+      sha256 "c822d8b5d185f56f23974ab46d2b2eaf9aed6accf6ae5314a9767189f71c12c6"
     end
     on_intel do
-      url "https://github.com/mtxr/claude-switch/releases/download/v1.2.1/csw-x86_64-apple-darwin"
-      sha256 "caa549c63adff387e008ddc9910d59b2c28610adaef19dbece86ff4ddf40afac"
+      url "https://github.com/mtxr/claude-switch/releases/download/v1.3.1/csw-x86_64-apple-darwin"
+      sha256 "64d5288ae44665df3f08f0c4cd5aaeca01c6ea1257188fc51506678c3294e753"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mtxr/claude-switch/releases/download/v1.2.1/csw-aarch64-unknown-linux-musl"
-      sha256 "7bc469e28e905f98be4b6fb8ea5796cbc84d3529a912fd549fc3760bd1cf238a"
+      url "https://github.com/mtxr/claude-switch/releases/download/v1.3.1/csw-aarch64-unknown-linux-musl"
+      sha256 "388ca5d46924bb6dab1483e29ebc922e1f427a69e9fa12f3a58453fa37277007"
     end
     on_intel do
-      url "https://github.com/mtxr/claude-switch/releases/download/v1.2.1/csw-x86_64-unknown-linux-musl"
-      sha256 "9a493f9403bbcd83cb954615f056456ef13478af529ced0e8f301289c7b00150"
+      url "https://github.com/mtxr/claude-switch/releases/download/v1.3.1/csw-x86_64-unknown-linux-musl"
+      sha256 "15b492daaac6d70f25bad5fdef737553a29719eaab04e08145a451431ab5c52e"
     end
   end
 
